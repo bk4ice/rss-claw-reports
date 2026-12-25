@@ -6,6 +6,6 @@
 
 ## 错误信息
 
-section_writer: section 'AI 产品与模型动态' failed after 3 attempts: Section writer returned no items
+section_writer: section 'AI 安全与对齐' failed after 3 attempts: Section writer returned no items
 
 本次未生成降级日报内容。请修复对应流程后重新运行日报生成。
