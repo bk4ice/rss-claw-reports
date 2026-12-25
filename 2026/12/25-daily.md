@@ -6,6 +6,6 @@
 
 ## 错误信息
 
-section_writer: section 'AI 商业战略与资本市场' failed after 3 attempts: Section writer returned no items
+section_writer: section 'AI 产业战略与竞争格局' failed after 3 attempts: Section writer returned no items
 
 本次未生成降级日报内容。请修复对应流程后重新运行日报生成。
