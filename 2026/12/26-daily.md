@@ -2,10 +2,10 @@
 
 ## 失败流程
 
-`section_writer`
+`closer`
 
 ## 错误信息
 
-section_writer: section 'AI 模型与智能体' failed after 3 attempts: Section writer returned no items
+closer: closer failed after 3 attempts: 无法从响应中提取 JSON:  {"headline":"安全护栏争议、AI基建承压与编程变革","opening_summary":"AI行业正经历**能力扩张与安全治理**的深度碰撞。Anthropic发布**Opus 5.6**旗舰模型，却因安全过滤器"规则成瘾"频繁误伤正常任务引发争议；三大实验室数据趋同显示AI**尚未到达起飞点**，RSIBench实测30轮自我改进后陷入停滞。与此同时，软银暂停**5000亿美元*...
 
 本次未生成降级日报内容。请修复对应流程后重新运行日报生成。
